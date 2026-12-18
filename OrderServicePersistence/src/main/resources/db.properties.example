@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/order_service
+db.username=root
+db.password=ViCtory@123
